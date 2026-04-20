@@ -1,6 +1,6 @@
 import turtle
 
-turtle.color("blue")
+turtle.color("black")
 turtle.speed(8)
 turtle.pensize(3)
 
@@ -13,4 +13,9 @@ while i < 4:
 
 
     i+=1
+
+turtle.left(45)
+turtle.forward(72)
+turtle.right(90)
+turtle.forward(72)
 turtle.done()
